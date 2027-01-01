@@ -113,7 +113,7 @@ gem "after_commit_everywhere", "~> 1.0"
 
 # AI
 gem "ruby-openai", require: false
-gem "anthropic", "~> 1.0", require: false
+gem "anthropic", "~> 2.25", require: false
 # AI transports (app/models/ai/transport). RubyLLM's API changes between minor releases, so
 # Gemfile.lock holds the version the AI tests run against; a contract test checks the API Sure uses.
 gem "ruby_llm", "~> 2.2", ">= 2.2.3"
