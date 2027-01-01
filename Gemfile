@@ -92,7 +92,7 @@ gem "stripe", require: false
 gem "plaid", require: false
 gem "httparty"
 gem "rotp", "~> 6.3"
-gem "rqrcode", "~> 3.0"
+gem "rqrcode", "~> 3.2"
 gem "webauthn", "~> 3.4"
 gem "websocket-driver", "~> 0.9"
 gem "activerecord-import"
